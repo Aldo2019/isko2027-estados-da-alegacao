@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+# TODO: substituir pelo nome real após a avaliação.
+message: "Se utilizar este material suplementar, cite conforme os metadados abaixo."
+type: dataset
+title: "Estados da alegação na cobertura de matemática produzida por IA — Material suplementar (ISKO-Brasil 2027)"
+authors:
+  - name: "Autores do artigo submetido à ISKO-Brasil 2027"
+version: "1.0.0-anon"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+keywords:
+  - organização do conhecimento
+  - estados da alegação
+  - matemática produzida por IA
+  - codificação intracodificador
+  - Hipótese de Riemann
+abstract: >-
+  Material suplementar anonimizado (corpus de notícias, fontes primárias e
+  planilhas de codificação intracodificador R1, R2 cega e consolidação R1xR2)
+  do artigo submetido à ISKO-Brasil 2027 sobre estados da alegação na
+  cobertura jornalística de matemática produzida por IA entre agosto e
+  novembro de 2026.
