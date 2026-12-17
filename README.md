@@ -12,6 +12,7 @@ Material suplementar anonimizado do artigo submetido à **ISKO-Brasil 2027** sob
 | `codificacao/codificacao_R1_2026-11-27.xlsx` | Planilha da Rodada 1 (R1) de codificação intracodificador | Análise de Conteúdo (R1) |
 | `codificacao/codificacao_R2_cega_2026-12-17.xlsx` | Planilha da Rodada 2 cega (R2), preenchida manualmente após 20 dias | Análise de Conteúdo (R2) |
 | `codificacao/consolidacao_R1xR2.xlsx` | Consolidação R1 × R2, adjudicação final e estatísticas de concordância | Resultados e Discussão |
+| `codificacao/*.json` | Versões em JSON das três planilhas (legíveis no navegador), com os mesmos dados e resultados | Seção 3 e Tabela 2 |
 
 ## Método resumido
 
