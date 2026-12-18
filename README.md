@@ -8,6 +8,7 @@ Material suplementar anonimizado do artigo submetido à **ISKO-Brasil 2027** sob
 |---|---|---|
 | `corpus/corpus_itens_C01-C35.csv` | Catálogo estruturado dos 35 itens (`C01`–`C35`) com metadados, URLs, manchete, primeira frase do lide e estado de referência | Metodologia e Corpus |
 | `corpus/fontes_primarias.md` | Fontes primárias dos episódios de agosto e novembro de 2026 e dados do repositório de conjecturas | Estudo de Caso e Fontes Primárias |
+| `corpus/nota_conjectura_7-3.md` | Estado "refutada" da Conjectura 7.3 | Seção 3 e Quadro 1 |
 | `codificacao/livro_de_codigos.md` | Definições operacionais, regras de atribuição, estados de referência e procedimento R1/R2 | Metodologia (Livro de Códigos) |
 | `codificacao/codificacao_R1_2026-11-27.xlsx` | Planilha da Rodada 1 (R1) de codificação intracodificador | Análise de Conteúdo (R1) |
 | `codificacao/codificacao_R2_cega_2026-12-17.xlsx` | Planilha da Rodada 2 cega (R2), preenchida manualmente após 20 dias | Análise de Conteúdo (R2) |
